@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>VisionGuard AI — Safety Report</title>
+<style>
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:2rem;background:#111827;color:#e5e7eb}
+h1{margin-bottom:.2rem} .status{display:inline-block;padding:.4rem 1rem;border-radius:999px;
+background:#c62828;color:#fff;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin:1.2rem 0}
+.card{background:#1f2937;border-radius:10px;padding:1rem} .k{color:#9ca3af;font-size:.85rem}
+.v{font-size:1.35rem;font-weight:700;margin-top:.3rem}
+table{border-collapse:collapse;width:100%;background:#1f2937;border-radius:10px;overflow:hidden}
+th,td{padding:.6rem .8rem;text-align:left;border-bottom:1px solid #374151}
+small{color:#9ca3af}
+</style></head><body>
+<h1>VisionGuard AI — Safety Report</h1>
+<p>Generated 2026-12-14 01:44 UTC &nbsp; <span class="status">VIOLATION DETECTED</span></p>
+<div class="grid"><div class="card"><div class="k">Source</div><div class="v">engineers_site.jpg</div></div><div class="card"><div class="k">Persons detected (peak frame / image)</div><div class="v">2</div></div><div class="card"><div class="k">Compliant persons</div><div class="v">1</div></div><div class="card"><div class="k">Compliance rate</div><div class="v">50%</div></div><div class="card"><div class="k">Direct violations (NO-* classes)</div><div class="v">1</div></div><div class="card"><div class="k">Inferred violations (person without detected PPE)</div><div class="v">0</div></div><div class="card"><div class="k">Total detections</div><div class="v">6</div></div><div class="card"><div class="k">Inference time</div><div class="v">530.4 ms/frame</div></div><div class="card"><div class="k">Throughput</div><div class="v">1.9 FPS</div></div></div>
+<h2>Annotated output</h2><img src="engineers_site_annotated.jpg" style="max-width:100%;border-radius:8px">
+<h2>Incidents</h2>
+<table><tr><th>Time (UTC)</th><th>Type</th><th>Kind</th><th>Severity</th>
+<th>Confidence</th><th>Snapshot</th></tr><tr><td>2026-12-14T01:44:32+00:00</td><td>NO-Safety Vest</td><td>direct</td><td>high</td><td>0.84</td><td>engineers_site_violation_snapshot.jpg</td></tr></table>
+<p><small>VisionGuard AI is a decision-support / screening tool for human review. It is not a certified safety system and must not be used as the sole basis for compliance records or disciplinary action.</small></p>
+</body></html>

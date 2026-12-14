@@ -1,0 +1,2 @@
+timestamp_utc,source,frame_time_seconds,violation_type,kind,severity,confidence,bbox_xyxy,snapshot_path,message
+2026-12-14T01:44:32+00:00,engineers_site.jpg,,NO-Safety Vest,direct,high,0.841,688.0;308.2;1030.5;750.1,engineers_site_violation_snapshot.jpg,NO-Safety Vest detected — required PPE missing

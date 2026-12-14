@@ -1,0 +1,19 @@
+[
+  {
+    "timestamp_utc": "2026-12-14T01:44:32+00:00",
+    "source": "engineers_site.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Safety Vest",
+    "kind": "direct",
+    "severity": "high",
+    "confidence": 0.841,
+    "bbox_xyxy": [
+      688.0,
+      308.2,
+      1030.5,
+      750.1
+    ],
+    "snapshot_path": "engineers_site_violation_snapshot.jpg",
+    "message": "NO-Safety Vest detected \u2014 required PPE missing"
+  }
+]
