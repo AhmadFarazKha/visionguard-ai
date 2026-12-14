@@ -1,0 +1,2 @@
+timestamp_utc,source,frame_time_seconds,violation_type,kind,severity,confidence,bbox_xyxy,snapshot_path,message
+2026-12-14T01:44:32+00:00,site_workers_ppe.jpg,,NO-Hardhat,inferred,medium,0.56,0.0;318.0;79.5;841.7,site_workers_ppe_violation_snapshot.jpg,Person without detected Hardhat (inferred — verify manually)

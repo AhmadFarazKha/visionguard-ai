@@ -1,0 +1,19 @@
+[
+  {
+    "timestamp_utc": "2026-12-14T01:44:32+00:00",
+    "source": "site_workers_ppe.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Hardhat",
+    "kind": "inferred",
+    "severity": "medium",
+    "confidence": 0.56,
+    "bbox_xyxy": [
+      0.0,
+      318.0,
+      79.5,
+      841.7
+    ],
+    "snapshot_path": "site_workers_ppe_violation_snapshot.jpg",
+    "message": "Person without detected Hardhat (inferred \u2014 verify manually)"
+  }
+]
