@@ -1,0 +1,5 @@
+timestamp_utc,source,frame_time_seconds,violation_type,kind,severity,confidence,bbox_xyxy,snapshot_path,message
+2026-12-14T01:44:33+00:00,workers_roof.jpg,,NO-Hardhat,inferred,medium,0.8389,881.6;246.8;997.9;578.4,workers_roof_violation_snapshot.jpg,Person without detected Hardhat (inferred — verify manually)
+2026-12-14T01:44:33+00:00,workers_roof.jpg,,NO-Hardhat,inferred,medium,0.4838,0.1;737.9;110.1;852.0,workers_roof_violation_snapshot.jpg,Person without detected Hardhat (inferred — verify manually)
+2026-12-14T01:44:33+00:00,workers_roof.jpg,,NO-Safety Vest,inferred,medium,0.8289,720.8;319.7;881.6;604.3,workers_roof_violation_snapshot.jpg,Person without detected Safety Vest (inferred — verify manually)
+2026-12-14T01:44:33+00:00,workers_roof.jpg,,NO-Safety Vest,inferred,medium,0.7657,531.0;438.2;624.9;675.4,workers_roof_violation_snapshot.jpg,Person without detected Safety Vest (inferred — verify manually)

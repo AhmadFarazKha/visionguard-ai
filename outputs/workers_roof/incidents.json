@@ -1,0 +1,70 @@
+[
+  {
+    "timestamp_utc": "2026-12-14T01:44:33+00:00",
+    "source": "workers_roof.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Hardhat",
+    "kind": "inferred",
+    "severity": "medium",
+    "confidence": 0.8389,
+    "bbox_xyxy": [
+      881.6,
+      246.8,
+      997.9,
+      578.4
+    ],
+    "snapshot_path": "workers_roof_violation_snapshot.jpg",
+    "message": "Person without detected Hardhat (inferred \u2014 verify manually)"
+  },
+  {
+    "timestamp_utc": "2026-12-14T01:44:33+00:00",
+    "source": "workers_roof.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Hardhat",
+    "kind": "inferred",
+    "severity": "medium",
+    "confidence": 0.4838,
+    "bbox_xyxy": [
+      0.1,
+      737.9,
+      110.1,
+      852.0
+    ],
+    "snapshot_path": "workers_roof_violation_snapshot.jpg",
+    "message": "Person without detected Hardhat (inferred \u2014 verify manually)"
+  },
+  {
+    "timestamp_utc": "2026-12-14T01:44:33+00:00",
+    "source": "workers_roof.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Safety Vest",
+    "kind": "inferred",
+    "severity": "medium",
+    "confidence": 0.8289,
+    "bbox_xyxy": [
+      720.8,
+      319.7,
+      881.6,
+      604.3
+    ],
+    "snapshot_path": "workers_roof_violation_snapshot.jpg",
+    "message": "Person without detected Safety Vest (inferred \u2014 verify manually)"
+  },
+  {
+    "timestamp_utc": "2026-12-14T01:44:33+00:00",
+    "source": "workers_roof.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Safety Vest",
+    "kind": "inferred",
+    "severity": "medium",
+    "confidence": 0.7657,
+    "bbox_xyxy": [
+      531.0,
+      438.2,
+      624.9,
+      675.4
+    ],
+    "snapshot_path": "workers_roof_violation_snapshot.jpg",
+    "message": "Person without detected Safety Vest (inferred \u2014 verify manually)"
+  }
+]
