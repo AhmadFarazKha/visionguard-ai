@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visionguard-ai"
+version = "1.0.0"
+description = "VisionGuard AI — PPE workplace-safety compliance monitor (Computer Vision, YOLOv8, ONNX Runtime, OpenCV)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "AGPL-3.0-only" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = ["computer-vision", "object-detection", "yolo", "onnx", "opencv",
+            "ppe-detection", "workplace-safety", "edge-ai"]
+dependencies = [
+    "numpy>=1.26,<3",
+    "opencv-python-headless>=4.9",
+    "onnxruntime>=1.17",
+    "Pillow>=10",
+    "PyYAML>=6",
+]
+
+[project.scripts]
+visionguard = "visionguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/AhmadFarazKha"
+Model = "https://huggingface.co/haroonx02/construction-ppe-yolo11n"
+
+[tool.setuptools.packages.find]
+where = ["src"]

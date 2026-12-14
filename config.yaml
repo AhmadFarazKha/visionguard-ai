@@ -1,0 +1,43 @@
+# VisionGuard AI configuration
+model_path: models/buildvision-hazards-v0.3.onnx
+
+# Canonical class names in the model's output order. To swap in another
+# YOLO-family PPE ONNX model, change model_path and this list together.
+class_names:
+  - Person
+  - Hardhat
+  - NO-Hardhat
+  - Safety Vest
+  - NO-Safety Vest
+  - NO-Mask
+  - Gloves
+  - Safety Shoes
+  - Excavator
+  - Wheel Loader
+  - Dump Truck
+  - Goggles
+  - NO-Goggles
+  - NO-Gloves
+
+input_size: 640
+confidence_threshold: 0.35
+iou_threshold: 0.45
+
+# PPE every person in frame is required to wear.
+# Options: hardhat, safety_vest, mask, gloves, goggles, safety_shoes
+required_ppe:
+  - hardhat
+  - safety_vest
+
+# Also flag a Person with no associated worn-PPE box (medium severity,
+# "verify manually"). Direct NO-* detections are always high severity.
+inferred_violations: true
+
+# Optional restricted zone as normalized [x1, y1, x2, y2] (0..1).
+# Example hard-hat zone covering the right half of the frame: [0.5, 0.0, 1.0, 1.0]
+zone: null
+
+# Video mode: minimum seconds between two logged incidents of the same type.
+incident_cooldown_seconds: 2.0
+max_snapshots: 10
+onnx_threads: 4
