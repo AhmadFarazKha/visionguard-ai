@@ -1,0 +1,79 @@
+{
+  "samples": {
+    "engineers_site.jpg": {
+      "persons_detected": 2,
+      "compliant_persons": 1,
+      "compliance_rate": 0.5,
+      "direct_violations": 1,
+      "inferred_violations": 0,
+      "detections_by_class": {
+        "Person": 2,
+        "NO-Safety Vest": 1,
+        "Hardhat": 2,
+        "Safety Vest": 1
+      },
+      "annotated_image": "outputs/engineers_site/engineers_site_annotated.jpg"
+    },
+    "site_workers_ppe.jpg": {
+      "persons_detected": 3,
+      "compliant_persons": 2,
+      "compliance_rate": 0.6667,
+      "direct_violations": 0,
+      "inferred_violations": 1,
+      "detections_by_class": {
+        "Hardhat": 4,
+        "Person": 3,
+        "Safety Vest": 5
+      },
+      "annotated_image": "outputs/site_workers_ppe/site_workers_ppe_annotated.jpg"
+    },
+    "workers_roof.jpg": {
+      "persons_detected": 8,
+      "compliant_persons": 4,
+      "compliance_rate": 0.5,
+      "direct_violations": 0,
+      "inferred_violations": 4,
+      "detections_by_class": {
+        "Person": 8,
+        "Hardhat": 6,
+        "Safety Vest": 6
+      },
+      "annotated_image": "outputs/workers_roof/workers_roof_annotated.jpg"
+    },
+    "site_workers_no_ppe.jpg": {
+      "persons_detected": 2,
+      "compliant_persons": 0,
+      "compliance_rate": 0.0,
+      "direct_violations": 3,
+      "inferred_violations": 0,
+      "detections_by_class": {
+        "Person": 2,
+        "NO-Safety Vest": 2,
+        "Hardhat": 1,
+        "NO-Hardhat": 1
+      },
+      "annotated_image": "outputs/site_workers_no_ppe/site_workers_no_ppe_annotated.jpg"
+    },
+    "workers_bricklaying.jpg": {
+      "persons_detected": 2,
+      "compliant_persons": 0,
+      "compliance_rate": 0.0,
+      "direct_violations": 1,
+      "inferred_violations": 3,
+      "detections_by_class": {
+        "Person": 2,
+        "NO-Safety Vest": 1
+      },
+      "annotated_image": "outputs/workers_bricklaying/workers_bricklaying_annotated.jpg"
+    }
+  },
+  "benchmark": {
+    "image": "engineers_site.jpg (1280x853)",
+    "runs": 10,
+    "mean_ms_per_frame": 369.0,
+    "min_ms_per_frame": 210.2,
+    "max_ms_per_frame": 531.3,
+    "fps": 2.7,
+    "note": "Measured on the build machine CPU (4 threads, shared host); a typical laptop CPU is usually faster."
+  }
+}
