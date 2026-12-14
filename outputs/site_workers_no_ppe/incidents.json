@@ -1,0 +1,53 @@
+[
+  {
+    "timestamp_utc": "2026-12-14T01:44:33+00:00",
+    "source": "site_workers_no_ppe.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Hardhat",
+    "kind": "direct",
+    "severity": "high",
+    "confidence": 0.4382,
+    "bbox_xyxy": [
+      1068.0,
+      78.4,
+      1202.9,
+      197.6
+    ],
+    "snapshot_path": "site_workers_no_ppe_violation_snapshot.jpg",
+    "message": "NO-Hardhat detected \u2014 required PPE missing"
+  },
+  {
+    "timestamp_utc": "2026-12-14T01:44:33+00:00",
+    "source": "site_workers_no_ppe.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Safety Vest",
+    "kind": "direct",
+    "severity": "high",
+    "confidence": 0.5241,
+    "bbox_xyxy": [
+      1021.6,
+      176.4,
+      1271.4,
+      443.6
+    ],
+    "snapshot_path": "site_workers_no_ppe_violation_snapshot.jpg",
+    "message": "NO-Safety Vest detected \u2014 required PPE missing"
+  },
+  {
+    "timestamp_utc": "2026-12-14T01:44:33+00:00",
+    "source": "site_workers_no_ppe.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Safety Vest",
+    "kind": "direct",
+    "severity": "high",
+    "confidence": 0.45,
+    "bbox_xyxy": [
+      288.7,
+      121.2,
+      550.9,
+      461.1
+    ],
+    "snapshot_path": "site_workers_no_ppe_violation_snapshot.jpg",
+    "message": "NO-Safety Vest detected \u2014 required PPE missing"
+  }
+]

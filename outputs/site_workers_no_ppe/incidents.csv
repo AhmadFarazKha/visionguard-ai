@@ -1,0 +1,4 @@
+timestamp_utc,source,frame_time_seconds,violation_type,kind,severity,confidence,bbox_xyxy,snapshot_path,message
+2026-12-14T01:44:33+00:00,site_workers_no_ppe.jpg,,NO-Hardhat,direct,high,0.4382,1068.0;78.4;1202.9;197.6,site_workers_no_ppe_violation_snapshot.jpg,NO-Hardhat detected — required PPE missing
+2026-12-14T01:44:33+00:00,site_workers_no_ppe.jpg,,NO-Safety Vest,direct,high,0.5241,1021.6;176.4;1271.4;443.6,site_workers_no_ppe_violation_snapshot.jpg,NO-Safety Vest detected — required PPE missing
+2026-12-14T01:44:33+00:00,site_workers_no_ppe.jpg,,NO-Safety Vest,direct,high,0.45,288.7;121.2;550.9;461.1,site_workers_no_ppe_violation_snapshot.jpg,NO-Safety Vest detected — required PPE missing
