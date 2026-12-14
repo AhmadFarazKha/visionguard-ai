@@ -1,0 +1,5 @@
+timestamp_utc,source,frame_time_seconds,violation_type,kind,severity,confidence,bbox_xyxy,snapshot_path,message
+2026-12-14T01:44:34+00:00,workers_bricklaying.jpg,,NO-Hardhat,inferred,medium,0.8216,110.3;379.8;347.9;993.6,workers_bricklaying_violation_snapshot.jpg,Person without detected Hardhat (inferred — verify manually)
+2026-12-14T01:44:34+00:00,workers_bricklaying.jpg,,NO-Hardhat,inferred,medium,0.5147,501.1;686.1;1011.4;1429.7,workers_bricklaying_violation_snapshot.jpg,Person without detected Hardhat (inferred — verify manually)
+2026-12-14T01:44:34+00:00,workers_bricklaying.jpg,,NO-Safety Vest,direct,high,0.6616,142.2;485.7;326.5;721.0,workers_bricklaying_violation_snapshot.jpg,NO-Safety Vest detected — required PPE missing
+2026-12-14T01:44:34+00:00,workers_bricklaying.jpg,,NO-Safety Vest,inferred,medium,0.5147,501.1;686.1;1011.4;1429.7,workers_bricklaying_violation_snapshot.jpg,Person without detected Safety Vest (inferred — verify manually)

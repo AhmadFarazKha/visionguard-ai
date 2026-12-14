@@ -1,0 +1,70 @@
+[
+  {
+    "timestamp_utc": "2026-12-14T01:44:34+00:00",
+    "source": "workers_bricklaying.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Hardhat",
+    "kind": "inferred",
+    "severity": "medium",
+    "confidence": 0.8216,
+    "bbox_xyxy": [
+      110.3,
+      379.8,
+      347.9,
+      993.6
+    ],
+    "snapshot_path": "workers_bricklaying_violation_snapshot.jpg",
+    "message": "Person without detected Hardhat (inferred \u2014 verify manually)"
+  },
+  {
+    "timestamp_utc": "2026-12-14T01:44:34+00:00",
+    "source": "workers_bricklaying.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Hardhat",
+    "kind": "inferred",
+    "severity": "medium",
+    "confidence": 0.5147,
+    "bbox_xyxy": [
+      501.1,
+      686.1,
+      1011.4,
+      1429.7
+    ],
+    "snapshot_path": "workers_bricklaying_violation_snapshot.jpg",
+    "message": "Person without detected Hardhat (inferred \u2014 verify manually)"
+  },
+  {
+    "timestamp_utc": "2026-12-14T01:44:34+00:00",
+    "source": "workers_bricklaying.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Safety Vest",
+    "kind": "direct",
+    "severity": "high",
+    "confidence": 0.6616,
+    "bbox_xyxy": [
+      142.2,
+      485.7,
+      326.5,
+      721.0
+    ],
+    "snapshot_path": "workers_bricklaying_violation_snapshot.jpg",
+    "message": "NO-Safety Vest detected \u2014 required PPE missing"
+  },
+  {
+    "timestamp_utc": "2026-12-14T01:44:34+00:00",
+    "source": "workers_bricklaying.jpg",
+    "frame_time_seconds": "",
+    "violation_type": "NO-Safety Vest",
+    "kind": "inferred",
+    "severity": "medium",
+    "confidence": 0.5147,
+    "bbox_xyxy": [
+      501.1,
+      686.1,
+      1011.4,
+      1429.7
+    ],
+    "snapshot_path": "workers_bricklaying_violation_snapshot.jpg",
+    "message": "Person without detected Safety Vest (inferred \u2014 verify manually)"
+  }
+]
